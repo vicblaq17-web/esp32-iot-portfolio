@@ -8,7 +8,7 @@ By a Computer Engineering student at FUTA.
 ## Embedded Systems / IoT
 | # | Project | Status |
 |---|---------|--------|
-| 01 | Smart Weather Station | Planned |
+| 01 | Smart Weather Station |Done|
 | 04 | Light Controller | Planned |
 | 07 | Gas/Smoke Alarm | Planned |
 
